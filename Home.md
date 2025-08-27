@@ -1,6 +1,3 @@
-This Project was created using lovable AI, The main goals for this project are:
+This Project is scoped out for creating a personal portfolio with emphasis on showcasing skills and expertise to Recruiters/ Hiring managers.
 
-1) Allow users to know about the developer.
-2) Create a professional outlook for the developer.
-
-I will ensure that more updates are being added as we move forward, Plans to those will spin up in upcoming releases, for now these remain as our objectives. Thanks!
+The Wiki Space will be maintained with related information and documentation supporting the project.
